@@ -1,15 +1,15 @@
 {
-  "execution_time": "2026-11-27 19:37:43 IST",
+  "execution_time": "2026-11-30 23:38:55 IST",
   "stocks_updated": 19,
   "market_regime": "Healthy Trending Market (Selective Buying)",
   "active_predictions": 57,
-  "bullish_calls_count": 5,
-  "bearish_calls_count": 1,
+  "bullish_calls_count": 6,
+  "bearish_calls_count": 0,
   "neutral_calls_count": 13,
-  "total_completed": 7187,
+  "total_completed": 7207,
   "wins": 92,
-  "losses": 2531,
-  "expired": 4564,
+  "losses": 2541,
+  "expired": 4574,
   "actionable_win_rate_percentage": 3.5,
   "status": "SUCCESS"
 }
